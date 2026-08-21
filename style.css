@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Georgia', serif;
+    background: #fff9f2;
+}
+
+/* Password Screen */
+#password-screen{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #fff0e6;
+}
+
+#password-screen h2{
+    font-size: 1.5rem;
+    color: #7a4a2a;
+    margin-bottom: 0.5rem;
+}
+
+#password-screen p{
+    color: #c4946a;
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+}
+
+#password-screen input{
+    padding: 0.8rem 1.5rem;
+    width: 200px;
+    border: 2px solid #ddb89a;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    text-align: center;
+    outline: none;
+    background: #fffdf8;
+    color: #7a4a2a;
+    letter-spacing: 1px;
+}
+
+#password-screen button{
+    margin-top: 1rem;
+    padding: 0.7rem 2.5rem;
+    background: #c4946a;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#password-screen button:hover{
+    background: #b07a4a;
+}
+
+#error-msg{
+    color: #e74c3c;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    display: none;
+}
+
+/*Main Content*/
+#main-content{
+    display: none;
+}
+
+/* Hero Section */
+#hero{
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #fff0e6, #ffd6b0, #ffb347);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#confetti-canvas{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+#hero-text{
+    position: relative;
+    z-index: 1;
+    color: #7a4a2a;
+    padding: 2px;
+}
+
+#hero-sub{
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: #c4946a;
+    letter-spacing: 1px;
+}
+
+.hero-title{
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #7a3a10;
+    line-height: 1.2;
+}
+
+.hero-wish{
+    font-size: 1.2rem;
+    color: #c4946a;
+    letter-spacing: 0.5px;
+}
+
+/*GALERI SECTION*/
+#galeri{
+    padding: 5rem 2rem;
+    background: #fff9f2;
+}
+
+.galeri-title{
+    font-size: 2rem;
+    color: #7a3a10;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.foto-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.foto-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.foto-item.muncul {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.foto-item img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(180, 120, 80, 0.2);
+}
+
+.foto-caption{
+    margin-top: 0.6rem;
+    font-size: 0.95rem;
+    color: #7a4a2a;
+    font-style: italic;
+    text-align: center;
+}
+
+/*PESAN CINTA*/
+#pesan{
+    padding: 6rem 2rem;
+    background: linear-gradient(180deg, #fff9f2, #fff9f6, #ffb347);
+    display: flex;
+    text-align: center;
+}
+
+.pesan-wrapper {
+    max-width: 650px;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.pesan-label{
+    font-size: 0.5rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #c4946a;
+    margin-bottom: 0.5rem;
+}
+
+.pesan-judul{
+    font-size: 2.2rem;
+    color: #7a3a10;
+    margin-bottom: 2.5rem;
+}
+
+.pesan-isi{
+    border-left: 4px solid #ddb98a;
+    border-radius: 0 20px 20px 0;
+    padding: 2rem 2.5rem;
+    background: #fffdf8;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin: 0;
+}
+
+.pesan-isi p{
+    font-size: 1.05rem;
+    color: #6b4c35;
+    line-height: 1.9;
+}
+
+.pesan-footer{
+    margin-top: 2rem;
+}
+
+.pesan-dari{
+    font-size: 0.95rem;
+    color: #c4946a;
+    font-style: italic;
+}
+
+.pesan-nama{
+    font-size: 1.8rem;
+    color: #7a3a10;
+    font-family: 'Georgia', serif;
+    margin-top: 0.3rem;
+}
+
